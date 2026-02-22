@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version:*)",
+      "Bash(npm --version:*)",
+      "Bash(npm install:*)",
+      "Bash(curl:*)",
+      "Bash(cmd.exe /c start http://localhost:8080)",
+      "Bash(npx tsc:*)",
+      "Bash(echo:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx vite build)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(\"E:/swift-ship-connect-main/swift-ship-connect-main/scripts/PATCH_FIX_GRANTS.sql\":*)",
+      "Bash(supabase --version:*)",
+      "Bash(scoop install:*)",
+      "Bash(choco install:*)",
+      "Bash(winget install Supabase.CLI)",
+      "Bash(/tmp/supabase.exe --version)",
+      "Bash(SUPABASE_ACCESS_TOKEN=your-supabase-access-token /tmp/supabase.exe functions deploy:*)",
+      "Bash(/tmp/supabase.exe functions deploy:*)",
+      "Bash(/tmp/supabase.exe link:*)",
+      "Bash(cat:*)",
+      "Bash(/tmp/supabase.exe login:*)",
+      "Bash(SUPABASE_ACCESS_TOKEN=your-supabase-access-token /tmp/supabase.exe login:*)",
+      "Bash(SUPABASE_ACCESS_TOKEN=your-supabase-access-token /tmp/supabase.exe secrets set OTP_API_BASE_URL=\"https://68bafc6d1e302.myxvest1.ru/checkpassword/api.php\" FIREBASE_PROJECT_ID=\"asialog-2aa38\" VITE_FIREBASE_PROJECT_ID=\"asialog-2aa38\" --project-ref uxjlhghytiysdtneiota)",
+      "Bash(SUPABASE_ACCESS_TOKEN=your-supabase-access-token /tmp/supabase.exe functions deploy:*)",
+      "Bash(ss:*)",
+      "Bash(ANON=\"your-supabase-anon-key\":*)",
+      "Bash(BASE=\"https://uxjlhghytiysdtneiota.supabase.co/functions/v1\")",
+      "Bash(__NEW_LINE_6129803aa836620c__ echo \"=== telegram-login ===\")",
+      "Bash(__NEW_LINE_6129803aa836620c__ echo \"\")",
+      "Bash(dir:*)",
+      "Bash(SUPABASE_ACCESS_TOKEN=your-supabase-access-token scripts/supabase.exe functions deploy:*)",
+      "Bash(npx supabase functions deploy:*)",
+      "Bash(npx supabase:*)",
+      "Bash(wc:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where:*)"
+    ]
+  }
+}
